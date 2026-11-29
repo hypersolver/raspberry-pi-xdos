@@ -1,0 +1,41 @@
+# XDOS 繁體中文（台灣）語言檔
+# 放在 SD:/XDOS/LANG/ZH-TW.TXT，XDOS.CFG 寫 LANG=ZH-TW。
+# 一行一個 KEY=文字（UTF-8）。沒有翻的 KEY 會顯示英文原文。
+# FONT=16 使用 SD:/XDOS/FONTS/XDOS-TC16.bin（桌面與 LVGL 程式的字型）。
+FONT=16
+
+# 桌面圖示與視窗標題：APP.<英文名稱>
+APP.Terminal=終端機
+APP.Notepad=記事本
+APP.Calculator=計算機
+APP.Paint=小畫家
+APP.Files=檔案
+APP.Arduino Files=Arduino 檔案
+APP.Browser=瀏覽器
+APP.LVGL Widgets=LVGL 元件
+APP.LVGL Benchmark=LVGL 效能測試
+APP.Video Player=影片播放
+APP.MP4 Player=MP4 播放器
+APP.Arduino MP4=Arduino 影片
+APP.Arduino MP3=Arduino 音樂
+APP.Music=音樂
+APP.LED Blink=LED 閃爍
+APP.Arduino LVGL=Arduino LVGL
+APP.Image View=圖片檢視
+APP.Internet Radio=網路電台
+APP.Settings=設定
+
+# 設定 XAPP 分頁（0182）
+SET.TAB_SYSTEM=系統設定
+SET.TAB_NETWORK=網路設定
+SET.TAB_DISPLAY=顯示設定
+
+# 電源選單
+MENU.RESTART=重新啟動
+MENU.SHUTDOWN=關機
+SHUTDOWN.TITLE=XDOS 已關機
+SHUTDOWN.SAFE=現在可以安全拔除電源。
+
+# 桌面狀態
+STATUS.USB_INPUT=USB 鍵盤 + 滑鼠
+STATUS.USB_NET=USB / 網路
